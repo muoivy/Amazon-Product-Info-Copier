@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Product Info Copier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <header class="app-header">
+      <div class="app-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" role="img">
+          <path d="M8 4.75h8a2 2 0 0 1 2 2v11.5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V6.75a2 2 0 0 1 2-2Z"/>
+          <path d="M9.25 4.75v-1a1.25 1.25 0 0 1 1.25-1.25h3a1.25 1.25 0 0 1 1.25 1.25v1"/>
+          <path d="m9.25 13 1.75 1.75 3.75-4"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Amazon Product Copier</h1>
+        <p>Category, Title, Ingredients &amp; About this item</p>
+      </div>
+    </header>
+
+    <section class="page-state" aria-label="Trạng thái trang hiện tại">
+      <span class="state-dot" id="stateDot" aria-hidden="true"></span>
+      <div>
+        <strong id="pageStateTitle">Đang kiểm tra trang…</strong>
+        <span id="pageStateDetail">Vui lòng đợi.</span>
+      </div>
+    </section>
+
+    <button id="copyButton" class="copy-button" type="button" disabled>
+      <span class="button-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="8" y="8" width="11" height="12" rx="2"/>
+          <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/>
+        </svg>
+      </span>
+      <span id="buttonLabel">Copy thông tin sản phẩm</span>
+      <span class="spinner" id="spinner" aria-hidden="true"></span>
+    </button>
+
+    <div id="resultMessage" class="result-message" role="status" aria-live="polite"></div>
+
+    <footer>
+      <span>Local-only processing</span>
+      <span>v1.0.0</span>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
